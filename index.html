@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>إذاعة القرآن الكريم</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: url("https://drive.google.com/uc?export=view&id=https://drive.google.com/file/d/1TqLWJdq0CNu2521J0-heIno58-7YmX-j/view?usp=sharing") no-repeat center center/cover;
+      font-family: "Tahoma", sans-serif;
+    }
+    .player {
+      text-align: center;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 25px 40px;
+      border-radius: 12px;
+      color: white;
+    }
+    button {
+      background: #28a745;
+      border: none;
+      padding: 15px 30px;
+      font-size: 18px;
+      border-radius: 8px;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #218838;
+    }
+  </style>
+</head>
+<body>
+  <div class="player">
+    <h2>📻 إذاعة القرآن الكريم</h2>
+    <audio id="radio" src="https://radioplus.sba.sa/ar/live/4" type="audio/mpeg"></audio>
+    <br><br>
+    <button onclick="toggleRadio()">▶️ تشغيل / ⏸ إيقاف</button>
+  </div>
+
+  <script>
+    const radio = document.getElementById('radio');
+    function toggleRadio() {
+      if (radio.paused) {
+        radio.play();
+      } else {
+        radio.pause();
+      }
+    }
+  </script>
+</body>
+</html>
